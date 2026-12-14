@@ -15,18 +15,29 @@ Creating visualizations to communicate key insights.
 
 ## Dashboard
 The dashboard provides a visual summary of the key sales performance metrics and insights derived from the analysis.
-
+![Meridian Sales Dashboard](dashboard.png)
 ## Key Findings
-The analysis revealed key insights into sales performance across product categories, customer segments, and sales channels. These findings highlight areas of strong performance and opportunities for business improvement.
+- Total net revenue was ₦9,430,550, with an estimated gross profit of ₦3,240,550 from 398 orders.
+- Electronics generated the highest category revenue of ₦3,848,625, while Personal Care generated the lowest at ₦906,275.
+- October recorded the highest monthly revenue of ₦1,097,230, while March recorded the lowest at ₦564,240.
+- Corporate customers generated the highest revenue of ₦3,262,820.
+- Physical Store sales generated ₦5,048,115, exceeding Online sales of ₦4,382,435.
+- Lagos generated the highest state revenue of ₦2,879,060.
 
 ## Recommendations
-The business should leverage insights from the sales analysis to improve sales performance, optimize product availability, and strengthen customer engagement across sales channels.
+- Because Electronics generated the highest revenue of ₦3,848,625, I recommend maintaining adequate stock of high-performing electronics products so that the business can sustain revenue generation.
+
+- Because Corporate customers generated the highest revenue of ₦3,262,820, I recommend strengthening relationships with corporate clients so that repeat purchases and customer loyalty can be improved.
+
+- Because Physical Store sales exceeded Online sales, I recommend improving online sales strategies so that the business can expand its digital revenue opportunities.
+
+- Because Lagos generated the highest state revenue of ₦2,879,060, I recommend sustaining effective sales strategies in Lagos while exploring opportunities to improve performance in other states.
 
 ## Limits
 The analysis is limited to the information available in the Meridian sales dataset. The findings describe observed sales performance and may not fully explain the underlying causes of sales trends.
 
 ## Files
 - [Excel Workbook](meridian_sales.xlsx)
-- [Dashboard PDF](dashboard.pdf)
+- [Dashboard PDF](dashboard.p
 - [Dashboard Image](dashboard.png)
 
