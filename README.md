@@ -4,7 +4,7 @@
 The objective of this project is to analyze Meridian's sales data to evaluate sales performance, identify top-performing products and categories, understand customer purchasing patterns, and provide data-driven recommendations to improve business performance.
 
 ## The Data
-The objective of this project is to analyze Meridian's sales data to evaluate sales performance, identify top-performing products and categories, understand customer purchasing patterns, and provide data-driven recommendations to improve business performance.
+The dataset contains retail sales transaction records, including product categories, customer segments, sales channels, states and revenue information. It was used to analyse sales performance and identify trends
 
 ## What I Did
 I conducted the analysis using Microsoft Excel. The process involved:
