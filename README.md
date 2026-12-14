@@ -39,5 +39,5 @@ The analysis is limited to the information available in the Meridian sales datas
 ## Files
 - [Excel Workbook](meridian_sales.xlsx)
 - [Dashboard PDF](dashboard.p
-- [Dashboard Image](dashboard.png)
+- ![Meridian Sales Dashboard](Retails-Sales_Dasboard.png_012144.png)
 
